@@ -5,7 +5,9 @@
  * can reuse the same normalization, distance, and crossing logic.
  */
 import type { Point } from './types.js';
-/** General epsilon for coordinate comparisons */
+/** One rendered pixel is the tolerance boundary for layout geometry comparisons. */
+export declare const PIXEL_EPSILON = 1;
+/** @deprecated Use `PIXEL_EPSILON`; retained until validation migrates in the rendering layer. */
 export declare const EPS = 1;
 export interface Segment {
     a: Point;

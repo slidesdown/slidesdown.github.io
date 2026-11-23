@@ -1,23 +1,23 @@
 import {
-  selectSvgElement
-} from "./chunks/mermaid.core/chunk-OYAV6JZA.mjs";
-import {
   JSON_SCHEMA,
   load
-} from "./chunks/mermaid.core/chunk-LNGE3PJU.mjs";
+} from "./chunks/mermaid.core/chunk-HPSUCWAI.mjs";
 import {
   registerLayoutLoaders
-} from "./chunks/mermaid.core/chunk-EJLWFMJV.mjs";
+} from "./chunks/mermaid.core/chunk-CFHHFPVC.mjs";
 import "./chunks/mermaid.core/chunk-DUW6YSOI.mjs";
-import "./chunks/mermaid.core/chunk-HNE4Q36P.mjs";
-import "./chunks/mermaid.core/chunk-WQQL4CDK.mjs";
-import "./chunks/mermaid.core/chunk-ZAUX2LTX.mjs";
-import "./chunks/mermaid.core/chunk-HAGFOTED.mjs";
-import "./chunks/mermaid.core/chunk-UHW7PFBP.mjs";
-import "./chunks/mermaid.core/chunk-AQDTSKZB.mjs";
+import {
+  selectSvgElement
+} from "./chunks/mermaid.core/chunk-OHR5NZHT.mjs";
+import "./chunks/mermaid.core/chunk-M57EVK23.mjs";
+import "./chunks/mermaid.core/chunk-DQASFODM.mjs";
+import "./chunks/mermaid.core/chunk-LEVMRMFU.mjs";
+import "./chunks/mermaid.core/chunk-AXFCVDMN.mjs";
+import "./chunks/mermaid.core/chunk-X4PVCEUW.mjs";
+import "./chunks/mermaid.core/chunk-STOXU5M4.mjs";
 import {
   registerIconPacks
-} from "./chunks/mermaid.core/chunk-YZO67HFG.mjs";
+} from "./chunks/mermaid.core/chunk-R3KSYZAL.mjs";
 import "./chunks/mermaid.core/chunk-J5ZVWO5B.mjs";
 import {
   cleanAndMerge,
@@ -27,7 +27,7 @@ import {
   isDetailedError,
   removeDirectives,
   utils_default
-} from "./chunks/mermaid.core/chunk-7S6XSTFO.mjs";
+} from "./chunks/mermaid.core/chunk-6MUBBAK2.mjs";
 import {
   UnknownDiagramError,
   addDirective,
@@ -56,7 +56,7 @@ import {
   styles_default,
   themes_default,
   updateSiteConfig
-} from "./chunks/mermaid.core/chunk-DSNLSHJZ.mjs";
+} from "./chunks/mermaid.core/chunk-BG4553SI.mjs";
 import {
   log,
   setLogLevel
@@ -74,7 +74,7 @@ var detector = /* @__PURE__ */ __name((txt) => {
   return /^\s*C4Context|C4Container|C4Component|C4Dynamic|C4Deployment/.test(txt);
 }, "detector");
 var loader = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/c4Diagram-XDPPPE54.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/c4Diagram-KJ2TOQU5.mjs");
   return { id, diagram: diagram2 };
 }, "loader");
 var plugin = {
@@ -88,7 +88,7 @@ var c4Detector_default = plugin;
 var id2 = "flowchart-v2";
 var detector2 = /* @__PURE__ */ __name((txt) => /^\s*(graph|flowchart)/.test(txt), "detector");
 var loader2 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/flowDiagram-IUGLLWBU.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/flowDiagram-MALGAFMO.mjs");
   return { id: id2, diagram: diagram2 };
 }, "loader");
 var plugin2 = {
@@ -104,7 +104,7 @@ var detector3 = /* @__PURE__ */ __name((txt) => {
   return /^\s*agentflow-beta\b/.test(txt);
 }, "detector");
 var loader3 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-TYUNFSNR.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-3B7GL73J.mjs");
   return { id: id3, diagram: diagram2 };
 }, "loader");
 var plugin3 = {
@@ -120,7 +120,7 @@ var detector4 = /* @__PURE__ */ __name((txt) => {
   return /^\s*swimlane-beta\b/.test(txt);
 }, "detector");
 var loader4 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/swimlanesDiagram-AYQRV4AK.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/swimlanesDiagram-OMPLPG4O.mjs");
   return { id: id4, diagram: diagram2 };
 }, "loader");
 var plugin4 = {
@@ -136,7 +136,7 @@ var detector5 = /* @__PURE__ */ __name((txt) => {
   return /^\s*erDiagram/.test(txt);
 }, "detector");
 var loader5 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/erDiagram-KYQIGQAA.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/erDiagram-EYBAPDEH.mjs");
   return { id: id5, diagram: diagram2 };
 }, "loader");
 var plugin5 = {
@@ -152,7 +152,7 @@ var detector6 = /* @__PURE__ */ __name((txt) => {
   return /^\s*gitGraph/.test(txt);
 }, "detector");
 var loader6 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/gitGraphDiagram-PDYL7XHY.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/gitGraphDiagram-STJD7YCW.mjs");
   return { id: id6, diagram: diagram2 };
 }, "loader");
 var plugin6 = {
@@ -168,7 +168,7 @@ var detector7 = /* @__PURE__ */ __name((txt) => {
   return /^\s*gantt/.test(txt);
 }, "detector");
 var loader7 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/ganttDiagram-R7GPNTJY.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/ganttDiagram-23REXITY.mjs");
   return { id: id7, diagram: diagram2 };
 }, "loader");
 var plugin7 = {
@@ -184,7 +184,7 @@ var detector8 = /* @__PURE__ */ __name((txt) => {
   return /^\s*info/.test(txt);
 }, "detector");
 var loader8 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/infoDiagram-MVDRKAX5.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/infoDiagram-KBXO4MBG.mjs");
   return { id: id8, diagram: diagram2 };
 }, "loader");
 var info = {
@@ -199,7 +199,7 @@ var detector9 = /* @__PURE__ */ __name((txt) => {
   return /^\s*pie/.test(txt);
 }, "detector");
 var loader9 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/pieDiagram-GNMPY74T.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/pieDiagram-J4AKIIQI.mjs");
   return { id: id9, diagram: diagram2 };
 }, "loader");
 var pie = {
@@ -214,7 +214,7 @@ var detector10 = /* @__PURE__ */ __name((txt) => {
   return /^\s*quadrantChart/.test(txt);
 }, "detector");
 var loader10 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/quadrantDiagram-D57K4MC3.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/quadrantDiagram-XTYBLID2.mjs");
   return { id: id10, diagram: diagram2 };
 }, "loader");
 var plugin8 = {
@@ -230,7 +230,7 @@ var detector11 = /* @__PURE__ */ __name((txt) => {
   return /^\s*xychart(-beta)?/.test(txt);
 }, "detector");
 var loader11 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/xychartDiagram-4URNHDU4.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/xychartDiagram-GGNKY7IX.mjs");
   return { id: id11, diagram: diagram2 };
 }, "loader");
 var plugin9 = {
@@ -246,7 +246,7 @@ var detector12 = /* @__PURE__ */ __name((txt) => {
   return /^\s*requirement(Diagram)?/.test(txt);
 }, "detector");
 var loader12 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/requirementDiagram-EQYSW5RA.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/requirementDiagram-Y7LWUY3S.mjs");
   return { id: id12, diagram: diagram2 };
 }, "loader");
 var plugin10 = {
@@ -262,7 +262,7 @@ var detector13 = /* @__PURE__ */ __name((txt) => {
   return /^\s*sequenceDiagram/.test(txt);
 }, "detector");
 var loader13 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/sequenceDiagram-BLEHNHQU.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/sequenceDiagram-5NDRBG5M.mjs");
   return { id: id13, diagram: diagram2 };
 }, "loader");
 var plugin11 = {
@@ -276,7 +276,7 @@ var sequenceDetector_default = plugin11;
 var id14 = "classDiagram";
 var detector14 = /* @__PURE__ */ __name((txt) => /^\s*classDiagram/.test(txt), "detector");
 var loader14 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/classDiagram-v2-4MYWR3UA.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/classDiagram-v2-L25IHNXF.mjs");
   return { id: id14, diagram: diagram2 };
 }, "loader");
 var plugin12 = {
@@ -290,7 +290,7 @@ var classDetector_V2_default = plugin12;
 var id15 = "stateDiagram";
 var detector15 = /* @__PURE__ */ __name((txt) => /^\s*stateDiagram/.test(txt), "detector");
 var loader15 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/stateDiagram-v2-A6IESKWZ.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/stateDiagram-v2-FJ4FJNEA.mjs");
   return { id: id15, diagram: diagram2 };
 }, "loader");
 var plugin13 = {
@@ -306,7 +306,7 @@ var detector16 = /* @__PURE__ */ __name((txt) => {
   return /^\s*journey/.test(txt);
 }, "detector");
 var loader16 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/journeyDiagram-BOSHW7O7.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/journeyDiagram-OPLOXDXO.mjs");
   return { id: id16, diagram: diagram2 };
 }, "loader");
 var plugin14 = {
@@ -427,7 +427,7 @@ var detector17 = /* @__PURE__ */ __name((txt, config = {}) => {
   return false;
 }, "detector");
 var loader17 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/flowDiagram-IUGLLWBU.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/flowDiagram-MALGAFMO.mjs");
   return { id: id17, diagram: diagram2 };
 }, "loader");
 var plugin15 = {
@@ -443,7 +443,7 @@ var detector18 = /* @__PURE__ */ __name((txt) => {
   return /^\s*timeline/.test(txt);
 }, "detector");
 var loader18 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/timeline-definition-JXYKGLGB.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/timeline-definition-SEUHKTQE.mjs");
   return { id: id18, diagram: diagram2 };
 }, "loader");
 var plugin16 = {
@@ -459,7 +459,7 @@ var detector19 = /* @__PURE__ */ __name((txt) => {
   return /^\s*mindmap/.test(txt);
 }, "detector");
 var loader19 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/mindmap-definition-6OY57UG3.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/mindmap-definition-I2QAS2VK.mjs");
   return { id: id19, diagram: diagram2 };
 }, "loader");
 var plugin17 = {
@@ -475,7 +475,7 @@ var detector20 = /* @__PURE__ */ __name((txt) => {
   return /^\s*kanban/.test(txt);
 }, "detector");
 var loader20 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/kanban-definition-FNSA4HC5.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/kanban-definition-BZKZHSQY.mjs");
   return { id: id20, diagram: diagram2 };
 }, "loader");
 var plugin18 = {
@@ -491,7 +491,7 @@ var detector21 = /* @__PURE__ */ __name((txt) => {
   return /^\s*sankey(-beta)?/.test(txt);
 }, "detector");
 var loader21 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/sankeyDiagram-SY24JHO5.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/sankeyDiagram-WGJFYUXA.mjs");
   return { id: id21, diagram: diagram2 };
 }, "loader");
 var plugin19 = {
@@ -507,7 +507,7 @@ var detector22 = /* @__PURE__ */ __name((txt) => {
   return /^\s*packet(-beta)?/.test(txt);
 }, "detector");
 var loader22 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-I5XIIV2D.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-DNEMPZML.mjs");
   return { id: id22, diagram: diagram2 };
 }, "loader");
 var packet = {
@@ -522,7 +522,7 @@ var detector23 = /* @__PURE__ */ __name((txt) => {
   return /^\s*radar-beta/.test(txt);
 }, "detector");
 var loader23 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-RJA3I4VV.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-L3MUGCDN.mjs");
   return { id: id23, diagram: diagram2 };
 }, "loader");
 var radar = {
@@ -537,7 +537,7 @@ var detector24 = /* @__PURE__ */ __name((txt) => {
   return /^\s*block(-beta)?/.test(txt);
 }, "detector");
 var loader24 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/blockDiagram-RJAE7QA3.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/blockDiagram-APKKGZFW.mjs");
   return { id: id24, diagram: diagram2 };
 }, "loader");
 var plugin20 = {
@@ -553,7 +553,7 @@ var detector25 = /* @__PURE__ */ __name((txt) => {
   return /^\s*treeView-beta/.test(txt);
 }, "detector");
 var loader25 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-ODIL2UCW.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-XPFHEONP.mjs");
   return { id: id25, diagram: diagram2 };
 }, "loader");
 var plugin21 = {
@@ -569,7 +569,7 @@ var detector26 = /* @__PURE__ */ __name((txt) => {
   return /^\s*architecture/.test(txt);
 }, "detector");
 var loader26 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/architectureDiagram-ZHVYKT53.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/architectureDiagram-YGSQEFNW.mjs");
   return { id: id26, diagram: diagram2 };
 }, "loader");
 var architecture = {
@@ -585,7 +585,7 @@ var detector27 = /* @__PURE__ */ __name((txt) => {
   return /^\s*eventmodeling/.test(txt);
 }, "detector");
 var loader27 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-PFBEJUXE.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-MHCOC4E2.mjs");
   return { id: id27, diagram: diagram2 };
 }, "loader");
 var plugin22 = {
@@ -601,7 +601,7 @@ var detector28 = /* @__PURE__ */ __name((txt) => {
   return /^\s*ishikawa(-beta)?\b/i.test(txt);
 }, "detector");
 var loader28 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/ishikawaDiagram-HPEHV2GE.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/ishikawaDiagram-M35NCXHK.mjs");
   return { id: id28, diagram: diagram2 };
 }, "loader");
 var ishikawa = {
@@ -616,7 +616,7 @@ var detector29 = /* @__PURE__ */ __name((txt) => {
   return /^\s*venn-beta/.test(txt);
 }, "detector");
 var loader29 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/vennDiagram-Q3Y3IDCW.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/vennDiagram-NNMJR3RB.mjs");
   return { id: id29, diagram: diagram2 };
 }, "loader");
 var plugin23 = {
@@ -632,7 +632,7 @@ var detector30 = /* @__PURE__ */ __name((txt) => {
   return /^\s*treemap/.test(txt);
 }, "detector");
 var loader30 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-CBK3MWTC.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/diagram-LA4NIPWU.mjs");
   return { id: id30, diagram: diagram2 };
 }, "loader");
 var treemap = {
@@ -647,7 +647,7 @@ var detector31 = /* @__PURE__ */ __name((txt) => {
   return /^\s*usecase-beta(?:\s|$)/.test(txt);
 }, "detector");
 var loader31 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/usecaseDiagram-WPOLBNNX.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/usecaseDiagram-AFA6YXN4.mjs");
   return { id: id31, diagram: diagram2 };
 }, "loader");
 var usecase = {
@@ -662,7 +662,7 @@ var detector32 = /* @__PURE__ */ __name((text) => {
   return /^\s*wardley-beta/i.test(text);
 }, "detector");
 var loader32 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/wardleyDiagram-IVAIDKWA.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/wardleyDiagram-S7YFUSEH.mjs");
   return { id: id32, diagram: diagram2 };
 }, "loader");
 var plugin24 = {
@@ -678,7 +678,7 @@ var detector33 = /* @__PURE__ */ __name((txt) => {
   return /^\s*cynefin-beta(?:[\s:]|$)/.test(txt);
 }, "detector");
 var loader33 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/cynefinDiagram-WF24UDRP.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/cynefinDiagram-L36ESFBY.mjs");
   return { id: id33, diagram: diagram2 };
 }, "loader");
 var cynefin = {
@@ -693,7 +693,7 @@ var detector34 = /* @__PURE__ */ __name((txt) => {
   return /^\s*railroad-beta/i.test(txt);
 }, "detector");
 var loader34 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/railroadDiagram-Y72NRBL7.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/railroadDiagram-MRQ6NCDL.mjs");
   return { id: id34, diagram: diagram2 };
 }, "loader");
 var railroad = {
@@ -708,7 +708,7 @@ var detector35 = /* @__PURE__ */ __name((txt) => {
   return /^\s*railroad-ebnf-beta/i.test(txt);
 }, "detector");
 var loader35 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/ebnfDiagram-V4P3TTPT.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/ebnfDiagram-UZSYDL2S.mjs");
   return { id: id35, diagram: diagram2 };
 }, "loader");
 var railroadEbnf = {
@@ -723,7 +723,7 @@ var detector36 = /* @__PURE__ */ __name((txt) => {
   return /^\s*railroad-abnf-beta/i.test(txt);
 }, "detector");
 var loader36 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/abnfDiagram-WEYOIA3C.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/abnfDiagram-S7VZAUFO.mjs");
   return { id: id36, diagram: diagram2 };
 }, "loader");
 var railroadAbnf = {
@@ -738,7 +738,7 @@ var detector37 = /* @__PURE__ */ __name((txt) => {
   return /^\s*railroad-peg-beta/i.test(txt);
 }, "detector");
 var loader37 = /* @__PURE__ */ __name(async () => {
-  const { diagram: diagram2 } = await import("./chunks/mermaid.core/pegDiagram-ECIUJNBX.mjs");
+  const { diagram: diagram2 } = await import("./chunks/mermaid.core/pegDiagram-FD4XPPHP.mjs");
   return { id: id37, diagram: diagram2 };
 }, "loader");
 var railroadPeg = {
@@ -1363,15 +1363,15 @@ var renderDiagram = /* @__PURE__ */ __name(async function(id38, text, svgContain
   svg.insertBefore(style1, firstChild);
   try {
     if (false) {
-      await profiler.span("draw", () => diag.renderer.draw(text, id38, "12.2.0", diag));
+      await profiler.span("draw", () => diag.renderer.draw(text, id38, "12.3.0", diag));
     } else {
-      await diag.renderer.draw(text, id38, "12.2.0", diag);
+      await diag.renderer.draw(text, id38, "12.3.0", diag);
     }
   } catch (e) {
     if (config.suppressErrorRendering) {
       removeTempElements();
     } else {
-      errorRenderer_default.draw(text, id38, "12.2.0");
+      errorRenderer_default.draw(text, id38, "12.3.0");
     }
     throw e;
   }

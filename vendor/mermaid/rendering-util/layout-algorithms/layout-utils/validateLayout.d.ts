@@ -7,6 +7,13 @@ export interface Issue {
     edgeId?: string;
     details?: Record<string, unknown>;
 }
+export interface ValidateLayoutOptions {
+    /**
+     * Whether `nodeId` is drawn attached to `toId`, so covering part of it is the notation
+     * and not an overlap. Asked in both directions for each pair; absent means no node is.
+     */
+    isAttached?: (nodeId: string, toId: string) => boolean;
+}
 export interface ValidateLayoutResult {
     ok: boolean;
     issues: Issue[];
@@ -54,4 +61,4 @@ export interface ValidateLayoutResult {
  *
  * Also computes scoring based on bends and crossings.
  */
-export declare function validateLayout(layout: LayoutData): ValidateLayoutResult;
+export declare function validateLayout(layout: LayoutData, options?: ValidateLayoutOptions): ValidateLayoutResult;

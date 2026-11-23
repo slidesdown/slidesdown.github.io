@@ -47,6 +47,7 @@ export interface FlowEdge {
     id?: string;
     animation?: 'fast' | 'slow';
     animate?: boolean;
+    step?: number;
 }
 export interface FlowClass {
     id: string;
@@ -65,6 +66,12 @@ export interface FlowSubGraph {
      * `subGraphId@{ ... }` statement, e.g. `{ view: 'collapsed' }`.
      */
     metadata?: NodeMetaData;
+}
+/** A node a subgraph listed but lost to an earlier, unrelated subgraph that lists it too. */
+export interface DroppedSubGraphMember {
+    node: string;
+    keptBy: string;
+    droppedFrom: string;
 }
 export interface FlowLink {
     length?: number;

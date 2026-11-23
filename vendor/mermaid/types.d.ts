@@ -26,6 +26,7 @@ export interface ParticipantMetaData {
 export interface EdgeMetaData {
     animation?: 'fast' | 'slow';
     animate?: boolean;
+    step?: number;
     curve?: 'basis' | 'bumpX' | 'bumpY' | 'cardinal' | 'catmullRom' | 'linear' | 'monotoneX' | 'monotoneY' | 'natural' | 'step' | 'stepAfter' | 'stepBefore';
 }
 import type { MermaidConfig } from './config.type.js';

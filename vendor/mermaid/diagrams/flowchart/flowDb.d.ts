@@ -1,6 +1,6 @@
 import type { DiagramDB } from '../../diagram-api/types.js';
 import type { Edge, Node } from '../../rendering-util/types.js';
-import type { FlowClass, FlowEdge, FlowLink, FlowSubGraph, FlowText, FlowVertex, FlowVertexTypeParam } from './types.js';
+import type { DroppedSubGraphMember, FlowClass, FlowEdge, FlowLink, FlowSubGraph, FlowText, FlowVertex, FlowVertexTypeParam } from './types.js';
 export declare class FlowDB implements DiagramDB {
     private vertexCounter;
     private config;
@@ -10,6 +10,7 @@ export declare class FlowDB implements DiagramDB {
     private classes;
     private subGraphs;
     private subGraphLookup;
+    private droppedSubGraphMembers;
     private tooltips;
     private subCount;
     private firstGraphFlag;
@@ -119,6 +120,14 @@ export declare class FlowDB implements DiagramDB {
         text: string;
         type: string;
     }): string;
+    /**
+     * Notes each member `subGraph` listed but lost to an earlier subgraph. An earlier
+     * subgraph nested anywhere inside `subGraph` is not a conflict, and neither is a
+     * repeated id, which is one subgraph.
+     */
+    private recordDroppedMembers;
+    /** Whether the subgraph `id` sits under `ancestor`, at any depth, among the subgraphs so far. */
+    private isNestedIn;
     private getPosForId;
     private indexNodes2;
     getDepthFirstPos(pos: number): number;
@@ -152,7 +161,9 @@ export declare class FlowDB implements DiagramDB {
     getData(): {
         nodes: Node[];
         edges: Edge[];
-        other: {};
+        other: {
+            droppedSubGraphMembers?: DroppedSubGraphMember[];
+        };
         config: import("../../config.type.js").MermaidConfig;
     };
     defaultConfig(): import("../../config.type.js").FlowchartDiagramConfig | undefined;
