@@ -1,13 +1,15 @@
 import type { Point } from '../../../types.js';
 import type { Node } from '../../types.js';
+import { type GridLabelSpanRequirement } from './labelGeometry.js';
 import type { GridRoutingTestOptions } from './router.js';
 import { RouteOccupancyIndex } from './routerOccupancy.js';
 import { type EdgeEndpointPlan, type EdgeRoutePlan, type PreparedEdgeRoutes } from './routerPlanning.js';
-import { type GridRoutingInstrumentation } from './routerInstrumentation.js';
+import type { GridRoutingInstrumentation } from './routerInstrumentation.js';
 import type { GridAttachment, GridContainerId, GridLayoutResult, GridRoutingContext, GridSide, PairedPortal } from './types.js';
 export declare const SELF_LOOP_PORT_GAP = 18;
 export declare const SELF_LOOP_PORT_OFFSET_STEP = 4;
 export interface PreparedRoutingModes {
+    overlapAvoidanceEnabled: boolean;
     compatibilityFastRoutes: Map<string, Point[]>;
     sparseHierarchyIds: Set<string>;
     sparseLcaIds: Set<string>;
@@ -30,8 +32,9 @@ export declare function portalAttachment(portal: PairedPortal, interior: boolean
 export declare function groupBoundaryEndpointAttachment(ownerId: string, side: GridSide, demandKey: string, result: GridLayoutResult, demandCoords: Map<string, number>): SegmentAttachment;
 export declare function reversePoints(points: Point[]): Point[];
 export declare function combinePointChains(chains: Point[][]): Point[];
+export declare function labelAwareSelfLoopCandidates(owner: Node, side: GridSide, index: number, demandCoord: number, requirement: GridLabelSpanRequirement): Point[][];
 export declare function orderedSelfLoopSides(node: Node, counts: Map<string, number>, selfLoopCounts: Map<string, number>): GridSide[];
-export declare function routeObstacleClearSelfLoop(owner: Node, ownerSideCounts: Map<string, number>, selfLoopCounts: Map<string, number>, result: GridLayoutResult): {
+export declare function routeObstacleClearSelfLoop(owner: Node, ownerSideCounts: Map<string, number>, selfLoopCounts: Map<string, number>, result: GridLayoutResult, labelRequirement?: GridLabelSpanRequirement, metrics?: GridRoutingInstrumentation): {
     points: Point[];
     side: GridSide;
     index: number;

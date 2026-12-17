@@ -9,6 +9,11 @@ export interface Issue {
 }
 export interface ValidateLayoutOptions {
     /**
+     * Require each owning edge to pass through the rendered label center.
+     * The shared default only requires intersection with the label rectangle.
+     */
+    requireEdgeLabelCenter?: boolean;
+    /**
      * Whether `nodeId` is drawn attached to `toId`, so covering part of it is the notation
      * and not an overlap. Asked in both directions for each pair; absent means no node is.
      */

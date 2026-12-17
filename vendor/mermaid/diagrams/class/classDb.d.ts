@@ -146,6 +146,7 @@ export declare class ClassDB implements DiagramDB {
      * to reassign children to the nearest user-declared namespace.
      */
     private resolveExplicitAncestor;
+    private getNamespaceLayoutIds;
     getData(): {
         nodes: Node[];
         edges: Edge[];

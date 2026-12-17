@@ -156,8 +156,17 @@ export declare class FlowDB implements DiagramDB {
     private getTypeFromVertex;
     private findNode;
     private destructEdgeType;
+    /**
+     * Adds a renderer node with parent, shape, style, and filtered layout metadata.
+     * Existing nodes receive style updates rather than being duplicated.
+     */
     private addNodeFromVertex;
     private getCompiledStyles;
+    /**
+     * Projects the database into renderer nodes and edges using the current configuration.
+     * Hides collapsed descendants, redirects boundary edges, and forwards only supported
+     * layout metadata for visible vertices and expanded subgraphs.
+     */
     getData(): {
         nodes: Node[];
         edges: Edge[];
@@ -166,6 +175,11 @@ export declare class FlowDB implements DiagramDB {
         };
         config: import("../../config.type.js").MermaidConfig;
     };
+    /**
+     * Rejects invalid inline coordinates and warns about unknown metadata when grid is selected.
+     * Expanded subgraph metadata may additionally specify a container `algorithm`.
+     */
+    validate(): void;
     defaultConfig(): import("../../config.type.js").FlowchartDiagramConfig | undefined;
     setAccTitle: (txt: string) => void;
     setAccDescription: (txt: string) => void;

@@ -1,4 +1,4 @@
-import { type GridRoutingInstrumentation } from './routerInstrumentation.js';
+import type { GridRoutingInstrumentation } from './routerInstrumentation.js';
 import type { ContainerRoutingTopology, GridOrientation, GridSide, RouterPoint } from './types.js';
 export type RouterTupleCost = [
     length: number,

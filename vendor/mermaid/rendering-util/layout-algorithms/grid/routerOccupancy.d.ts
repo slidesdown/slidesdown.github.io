@@ -1,11 +1,6 @@
 import type { Point } from '../../../types.js';
 import type { RouterPoint } from './types.js';
 /**
- * Parallel runs of different edges closer than this are hard to tell apart, so candidates avoid them.
- * Perpendicular crossings are not affected.
- */
-export declare const EDGE_CLEARANCE_PX = 24;
-/**
  * Container-scoped index of committed route segments.
  *
  * Routes from different edges must not share a corridor, so every routed edge registers its

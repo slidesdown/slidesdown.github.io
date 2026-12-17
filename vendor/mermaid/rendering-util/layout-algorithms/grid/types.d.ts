@@ -1,17 +1,11 @@
+import type { GridHorizontalAlign, GridPlacement, GridVerticalAlign } from '../../../types.js';
 import type { LayoutData, Node } from '../../types.js';
 import type { Point } from '../../../types.js';
 import type { GridRoutingFallbackReason, GridRoutingInstrumentation } from './routerInstrumentation.js';
+import type { GridLabelRequirements } from './labelSpacing.js';
 export declare const ROOT_CONTAINER_ID = "__grid_root__";
 export declare const GRID_LABEL_PREFIX = "edge-label-";
 export type GridContainerId = string;
-export type GridHorizontalAlign = 'left' | 'center' | 'right';
-export type GridVerticalAlign = 'top' | 'center' | 'bottom';
-export interface GridPlacement {
-    row?: number;
-    column?: number;
-    horizontalAlign?: GridHorizontalAlign;
-    verticalAlign?: GridVerticalAlign;
-}
 export type GridSide = 'left' | 'right' | 'top' | 'bottom';
 export type GridOrientation = 'H' | 'V';
 export type GridCurve = 'basis' | 'bumpX' | 'bumpY' | 'cardinal' | 'catmullRom' | 'linear' | 'monotoneX' | 'monotoneY' | 'natural' | 'step' | 'stepAfter' | 'stepBefore' | 'rounded';
@@ -111,7 +105,7 @@ export interface GridRoutingContext {
     metrics?: GridRoutingInstrumentation;
 }
 export interface GridLayoutConfigNormalized {
-    placements: Map<string, GridPlacement>;
+    placements: Map<string, GridPlacement[]>;
     columns: number;
     rowGap: number;
     columnGap: number;
@@ -120,6 +114,8 @@ export interface GridLayoutConfigNormalized {
     titleGap: number;
     horizontalAlign: GridHorizontalAlign;
     verticalAlign: GridVerticalAlign;
+    curve: GridCurve;
+    edgeCornerRadius: number;
 }
 export interface GridResolvedPlacement {
     item: Node;
@@ -186,6 +182,10 @@ export interface GridAttachmentDemand {
     oppositeCoord: number;
     preferredCoord: number;
     compactPortal: boolean;
+    inner?: {
+        demandKey: string;
+        side: GridSide;
+    };
 }
 export interface GridAttachment {
     port: Point;
@@ -199,6 +199,7 @@ export interface GridLayoutResult {
     containers: Map<GridContainerId, GridContainerLayoutMeta>;
     itemMeta: Map<string, GridItemLayoutMeta>;
     sourceOrder: Map<string, number>;
+    labelRequirements: GridLabelRequirements;
 }
 export interface GridError extends Error {
     code: GridErrorCode;
@@ -215,21 +216,9 @@ export declare const GRID_DEFAULTS: {
     titleGap: number;
     horizontalAlign: GridHorizontalAlign;
     verticalAlign: GridVerticalAlign;
+    curve: GridCurve;
+    edgeCornerRadius: number;
 };
-export type GridLayoutData = LayoutData & {
-    config: LayoutData['config'] & {
-        grid?: {
-            placements?: Record<string, GridPlacement>;
-            columns?: number;
-            rowGap?: number;
-            columnGap?: number;
-            cellGap?: number;
-            containerPadding?: number;
-            titleGap?: number;
-            horizontalAlign?: GridHorizontalAlign;
-            verticalAlign?: GridVerticalAlign;
-        };
-    };
-};
+export type GridLayoutData = LayoutData;
 export declare function isEdgeLabelNode(node: Node): boolean;
 export declare function isFinitePositiveNumber(value: unknown): value is number;

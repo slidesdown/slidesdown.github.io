@@ -9,6 +9,11 @@ export interface EdgeEndpointEntry {
     oppositeCoord: number;
     preferredCoord: number;
     compactPortal: boolean;
+    ambiguousSides?: readonly GridSide[];
+    inner?: {
+        demandKey: string;
+        side: GridSide;
+    };
 }
 export interface EdgeEndpointPlan {
     chain: EdgeEndpointEntry[];
@@ -36,6 +41,7 @@ export interface PreparedEdgeRoutes {
     demandCoords: Map<string, number>;
     endpointCandidatesByEdge: Map<string, EdgeRouteCandidates>;
     endpointIncidentCounts: Map<string, number>;
+    coordinatedEndpointIds: Set<string>;
 }
 export declare function ownerGroupTitle(node: Node): boolean;
 export declare function ownerSideKey(ownerId: string, side: GridSide): string;
@@ -46,6 +52,7 @@ export interface EndpointCandidate {
     port: RouterPoint;
     connect: RouterPoint;
     rank: number;
+    onAssignedSide?: boolean;
 }
 export declare function sideOrder(side: GridSide): number;
 export declare function sideInterval(owner: Node, side: GridSide): {

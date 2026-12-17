@@ -1,6 +1,12 @@
-import { type GridRoutingInstrumentation } from './routerInstrumentation.js';
+import type { GridRoutingInstrumentation } from './routerInstrumentation.js';
 import type { ContainerRoutingTopology, GridSide, PairedPortal, PortalRange, RouterArc, RouterPoint, RouterRect, RouterSearchArc, RouterVertex } from './types.js';
 export declare const ROUTE_CLEARANCE_PX = 6;
+/**
+ * Parallel runs of different edges closer than this are hard to tell apart, so candidates avoid them.
+ * Perpendicular crossings are not affected. Lives here (rather than routerOccupancy.ts) because it is
+ * shared with routerPlanning.ts and routerConstraint.ts already imports from this module.
+ */
+export declare const EDGE_CLEARANCE_PX = 24;
 export declare const DEFAULT_MAX_ROUTING_ESTIMATED_BYTES: number;
 export interface RouterObstacleInput {
     id: string;

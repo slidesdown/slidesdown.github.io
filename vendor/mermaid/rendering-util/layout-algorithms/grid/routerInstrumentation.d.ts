@@ -1,10 +1,5 @@
 import type { Point } from '../../../types.js';
-export type GridRoutingFallbackReason = 'vertex_cap' | 'adjacency_cap' | 'estimated_memory_cap' | 'search_state_cap';
-export declare class GridRoutingResourceLimitError extends Error {
-    readonly reason: GridRoutingFallbackReason;
-    readonly searchStateScope?: "edge" | "invocation" | undefined;
-    constructor(reason: GridRoutingFallbackReason, message: string, searchStateScope?: "edge" | "invocation" | undefined);
-}
+export type GridRoutingFallbackReason = 'vertex_cap' | 'adjacency_cap' | 'estimated_memory_cap' | 'search_state_cap' | 'label_index_work_cap' | 'label_placement_exhausted';
 export interface GridRouteInstrumentation {
     edgeId: string;
     routeOrder: number;
@@ -31,6 +26,13 @@ export interface GridRoutingInstrumentation {
     hierarchyBoundaryTransitions: number;
     labelOverlayBuilds: number;
     labelOverlayVertices: number;
+    labelSpacingEdgesExamined: number;
+    labelSpacingEligibleEdges: number;
+    labelSpacingBoundariesExpanded: number;
+    labelSpacingPixelsAdded: number;
+    labelAwareSelfLoopCandidates: number;
+    labelAwareSelfLoopsCommitted: number;
+    labelAwareSelfLoopFallbacks: number;
     searches: number;
     expandedStates: number;
     maxOpenSet: number;
@@ -71,6 +73,13 @@ export declare const gridRoutingMetricDisposition: {
     readonly hierarchyBoundaryTransitions: "transactional";
     readonly labelOverlayBuilds: "cumulative";
     readonly labelOverlayVertices: "cumulative";
+    readonly labelSpacingEdgesExamined: "cumulative";
+    readonly labelSpacingEligibleEdges: "cumulative";
+    readonly labelSpacingBoundariesExpanded: "cumulative";
+    readonly labelSpacingPixelsAdded: "cumulative";
+    readonly labelAwareSelfLoopCandidates: "cumulative";
+    readonly labelAwareSelfLoopsCommitted: "transactional";
+    readonly labelAwareSelfLoopFallbacks: "cumulative";
     readonly searches: "cumulative";
     readonly expandedStates: "cumulative";
     readonly maxOpenSet: "cumulative";
